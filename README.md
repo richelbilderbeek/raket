@@ -1,5 +1,4 @@
-# raket
-
+# raket <img src="man/figures/logo.svg" align="right" height="139" alt="raket logo" />
 ```
 raket is not intended to be fully tested!
 The experiment itself is the test

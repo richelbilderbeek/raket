@@ -1,5 +1,7 @@
 # raket
 
+![raket logo](logo.svg){ align=right width="139" }
+
 ```text
 raket is not intended to be fully tested!
 The experiment itself is the test
