@@ -92,3 +92,6 @@ Package|[![Travis CI logo](pics/TravisCI.png)](https://travis-ci.org)|[![Codecov
 
 ![First registration of the article](pics/osf_registration_1.png)
 
+## Website
+
+See [the raket website](https://richelbilderbeek.github.io/raket/).

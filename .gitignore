@@ -45,3 +45,6 @@ tests/testthat/*.RDa
 tests/testthat/pirouette_*
 vignettes/*.log
 vignettes/*.trees
+
+site/
+wordlist.dic
